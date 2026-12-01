@@ -41,3 +41,6 @@ ENV/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Submission archive (upload to LMS, keep repo clean)
+*.zip
